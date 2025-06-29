@@ -1,0 +1,1 @@
+{"name":"Local: bubbleSort2","url":"c:\\Users\\Asus\\OneDrive\\Desktop\\array\\bubbleSort2.cpp","tests":[{"id":1705055664155,"input":"11 225 44 88 75","output":"11 44 75 88 225"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\Asus\\OneDrive\\Desktop\\array\\bubbleSort2.cpp","group":"local","local":true}

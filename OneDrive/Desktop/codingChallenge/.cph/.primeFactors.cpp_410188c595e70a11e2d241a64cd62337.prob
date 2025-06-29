@@ -1,0 +1,1 @@
+{"name":"Local: primeFactors","url":"c:\\Users\\Asus\\OneDrive\\Desktop\\codingChallenge\\primeFactors.cpp","tests":[{"id":1705826973972,"input":"4","output":"2 2"},{"id":1705828701473,"input":"9","output":"3 3"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\Asus\\OneDrive\\Desktop\\codingChallenge\\primeFactors.cpp","group":"local","local":true}

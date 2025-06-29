@@ -1,0 +1,1 @@
+{"name":"Local: sumOfDigits","url":"c:\\Users\\Asus\\OneDrive\\Desktop\\codingChallenge\\sumOfDigits.cpp","tests":[{"id":1705309454458,"input":"214","output":"7"},{"id":1705309476914,"input":"12345","output":"15"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\Asus\\OneDrive\\Desktop\\codingChallenge\\sumOfDigits.cpp","group":"local","local":true}
